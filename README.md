@@ -64,6 +64,18 @@ routing is not about choosing model its about optimizing sistem. choosing model 
 > AUTOMATIC1111 [here](https://huggingface.co/blog/gradio-workflow-1111)
 >> its a canvas , there is prompt matrix you can generate image and control its attriibute with multiple windows of slider
 >>> tommorrow stuff
+>>>
+>>> $mysqlBin = "C:\Program Files\MySQL\MySQL Server 8.4\bin"
+
+$userPath = [Environment]::GetEnvironmentVariable("Path", "User")
+
+if (($userPath -split ";") -notcontains $mysqlBin) {
+    [Environment]::SetEnvironmentVariable(
+        "Path",
+        "$userPath;$mysqlBin",
+        "User"
+    )
+}
 
 
 ### thehackernews 
